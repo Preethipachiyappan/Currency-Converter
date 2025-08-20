@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  font-family: "Open Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+   box-sizing: border-box;
+}
+
+body{
+  width:100vw;
+  height:100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e3c1c1;
+}
+.currency-converter{
+  width: 400px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 10px 20px;
+}
+.logo img {
+  width: 200px;
+  margin-bottom: 15px;
+  display: block;
+  margin:0 auto;
+
+  
+
+}
+h1{
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 20px;
+  padding: 10px 0px;
+  color: #3498db;
+  margin-bottom: 15px;
+  text-align: center;
+  border-bottom: 2px dashed #ccc;
+  border-top: 2px dashed #ccc;
+  
+}
+.box{
+  width: 100%;
+  height: 400px;
+}
+.card label {
+  display: block;
+  margin-top: 12px; /* ✅ Space above each label */
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+.input-container{
+  margin-bottom: 15px;
+}
+label{
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color:#888;
+}
+input,select{
+  display: block;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 18px;
+  outline:none;
+}
+input:focus,select:focus{
+  border-color: #3498db;
+}
+.result{
+  margin:20px 0px;
+  padding: 10px;
+  border:2px dotted #3498db;
+  border-radius: 4px;
+}
+.result p{
+  margin:10px 0;
+  color:#3498db;
+  font-weight: bold;
+  text-align: center;
+}
